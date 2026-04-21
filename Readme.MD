@@ -97,14 +97,14 @@ Server frontend akan berjalan di http://localhost:5173. Buka URL tersebut di bro
 
 | Halaman Login | Halaman Register |
 | :---: | :---: |
-| ![Login](Login.png) | ![Register](Register.png) |
+| ![Login](Screenshot/Login.png) | ![Register](Screenshot/Register.png) |
 
 ---
 
 ### 2. Dashboard Peta Interaktif
 > *Tampilan utama WebGIS dengan sidebar list data fasilitas di kiri dan peta Leaflet di kanan.*
 
-![Dashboard Peta](HomePage.png)
+![Dashboard Peta](Screenshot/HomePage.png)
 
 ---
 
@@ -113,4 +113,4 @@ Server frontend akan berjalan di http://localhost:5173. Buka URL tersebut di bro
 
 | Popup Marker | Modal Tambah Fasilitas | Modal Edit Fasilitas |
 | :---: | :---: | :---: |
-| ![Popup Marker](PopupMarker.png) | ![Tambah Fasilitas](AddFasilitas.png) | ![Edit Fasilitas](EditFasilitas.png) |
+| ![Popup Marker](Screenshot/PopupMarker.png) | ![Tambah Fasilitas](Screenshot/AddFasilitas.png) | ![Edit Fasilitas](Screenshot/EditFasilitas.png) |
